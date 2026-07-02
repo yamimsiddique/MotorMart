@@ -1,0 +1,23 @@
+{
+  "name": "motormart-automotive-platform",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Production-ready MotorMart automotive parts marketplace website.",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0"
+  },
+  "keywords": [
+    "motormart",
+    "automotive-parts",
+    "vite",
+    "static-website"
+  ],
+  "author": "MotorMart",
+  "license": "UNLICENSED",
+  "devDependencies": {
+    "vite": "^5.4.11"
+  }
+}

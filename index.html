@@ -1,0 +1,338 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#171814" />
+    <meta
+      name="description"
+      content="MotorMart is a premium automotive parts marketplace for new, reconditioned, used imported and CKD parts in Bangladesh and international sourcing markets."
+    />
+    <meta property="og:title" content="MotorMart | Premium Automotive Parts" />
+    <meta
+      property="og:description"
+      content="Browse premium automotive parts with BDT pricing, product imagery, condition notes and quick enquiry support."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="/assets/motormart-hero-bg.webp" />
+    <link rel="icon" type="image/png" href="/assets/motormart-favicon.png" />
+    <link rel="apple-touch-icon" href="/assets/motormart-apple-touch.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <link rel="preload" as="image" href="/assets/motormart-hero-bg.webp" />
+    <link rel="preload" as="image" href="/assets/motormart-logo-official.png" />
+    <link rel="stylesheet" href="/src/styles.css" />
+    <title>MotorMart | Premium Automotive Parts</title>
+  </head>
+  <body>
+    <div class="splash" id="splash" aria-hidden="true">
+      <div class="splash__stage">
+        <div class="splash__road"></div>
+        <div class="splash__headlight"></div>
+        <div class="splash__beam"></div>
+        <img class="splash__logo" src="/assets/motormart-logo-official.png" alt="" width="96" height="96" />
+        <p class="splash__name">MotorMart</p>
+        <div class="splash__line"></div>
+      </div>
+    </div>
+
+    <header class="site-header" id="home">
+      <nav class="nav" aria-label="Primary navigation">
+        <a class="brand" href="#home" aria-label="MotorMart home">
+          <img class="brand__logo" src="/assets/motormart-logo-official.png" alt="MotorMart logo" width="44" height="44" />
+          <span class="brand__name">MotorMart</span>
+        </a>
+
+        <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="primaryMenu" aria-label="Open menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <div class="nav__links" id="primaryMenu">
+          <a href="#ranges">Ranges</a>
+          <a href="#catalogue">Catalogue</a>
+          <a href="#brands">Brands</a>
+          <a href="#support">Support</a>
+          <a href="#contact">Contact</a>
+        </div>
+
+        <div class="nav__actions">
+          <a class="button button--ghost button--small" href="#catalogue">Browse</a>
+          <a class="button button--light button--small" href="#request">Request a Part</a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="heroTitle">
+        <div class="hero__inner shell">
+          <div class="hero__content">
+            <span class="eyebrow">
+              <img src="/assets/motormart-logo-official.png" alt="" width="24" height="24" />
+              MotorMart Automotive Parts
+            </span>
+            <h1 id="heroTitle">Premium automotive parts, sourced with confidence.</h1>
+            <p>
+              MotorMart helps workshops, dealers and car owners find selected automotive parts with clear condition notes,
+              vehicle fitment details and quick enquiry support for Bangladesh and international sourcing needs.
+            </p>
+            <div class="hero__actions">
+              <a class="button" href="#catalogue">Browse Catalogue</a>
+              <a class="button button--ghost" href="#request">Request a Part</a>
+            </div>
+            <div class="trust-strip" aria-label="MotorMart trust highlights">
+              <article>
+                <strong>Verified details</strong>
+                <span>Condition and fitment notes</span>
+              </article>
+              <article>
+                <strong>BDT pricing</strong>
+                <span>Clear local-market pricing</span>
+              </article>
+              <article>
+                <strong>Fast enquiry</strong>
+                <span>WhatsApp-friendly follow-up</span>
+              </article>
+            </div>
+          </div>
+
+          <aside class="hero-card" aria-label="MotorMart highlights">
+            <h2>What we handle</h2>
+            <ul>
+              <li>Reconditioned, used imported and CKD parts</li>
+              <li>Brand-new Radex range for BYD, DFSK and Haval</li>
+              <li>Product images, availability notes and fitment checks</li>
+            </ul>
+          </aside>
+        </div>
+      </section>
+
+      <section class="section" id="ranges">
+        <div class="shell">
+          <div class="section__head">
+            <p class="kicker">Parts ranges</p>
+            <h2>Simple sourcing for new and reconditioned parts.</h2>
+            <p>
+              Browse MotorMart parts first. Scroll down and you will also find the Radex range for selected brand-new parts.
+            </p>
+          </div>
+          <div class="range-grid">
+            <article class="range-card">
+              <div>
+                <h3>MotorMart Range</h3>
+                <p>Reconditioned, used imported and CKD components for BMW, Mercedes-Benz and Range Rover.</p>
+              </div>
+              <div class="tag-row" aria-label="MotorMart supported categories">
+                <span>BMW</span><span>Mercedes-Benz</span><span>Range Rover</span><span>Engines</span><span>Nose cuts</span><span>Body parts</span>
+              </div>
+            </article>
+            <article class="range-card range-card--radex">
+              <div>
+                <h3>Radex New Parts</h3>
+                <p>Brand-new automotive parts for BYD, DFSK and Haval, shown as a normal customer-facing catalogue range.</p>
+              </div>
+              <div class="tag-row" aria-label="Radex supported categories">
+                <span>BYD</span><span>DFSK</span><span>Haval</span><span>Lights</span><span>Mirrors</span><span>Steering</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--catalogue" id="catalogue">
+        <div class="shell">
+          <div class="section__head">
+            <p class="kicker">Catalogue</p>
+            <h2>Search by brand, condition or category.</h2>
+            <p>
+              Every listing includes a consistent image, BDT price, condition and availability note. Use the filters and send an enquiry for fitment confirmation.
+            </p>
+          </div>
+
+          <form class="filter-bar" id="filterForm" aria-label="Product filters">
+            <label>
+              <span class="sr-only">Search catalogue</span>
+              <input id="searchInput" type="search" placeholder="Search engine, nose cut, BYD, Range Rover..." autocomplete="off" />
+            </label>
+            <label>
+              <span class="sr-only">Filter by vehicle brand</span>
+              <select id="brandFilter">
+                <option value="all">All vehicle brands</option>
+                <option value="BMW">BMW</option>
+                <option value="Mercedes-Benz">Mercedes-Benz</option>
+                <option value="Range Rover">Range Rover</option>
+                <option value="BYD">BYD</option>
+                <option value="DFSK">DFSK</option>
+                <option value="Haval">Haval</option>
+              </select>
+            </label>
+            <label>
+              <span class="sr-only">Filter by condition</span>
+              <select id="conditionFilter">
+                <option value="all">All conditions</option>
+                <option value="New">New</option>
+                <option value="Reconditioned">Reconditioned</option>
+                <option value="Used Imported">Used Imported</option>
+                <option value="CKD">CKD</option>
+              </select>
+            </label>
+            <label>
+              <span class="sr-only">Filter by range</span>
+              <select id="rangeFilter">
+                <option value="all">All ranges</option>
+                <option value="MotorMart">MotorMart</option>
+                <option value="Radex">Radex</option>
+              </select>
+            </label>
+          </form>
+
+          <div class="catalogue-status" id="catalogueStatus" aria-live="polite"></div>
+          <div class="product-grid" id="productGrid"></div>
+          <div class="empty-state" id="emptyState" hidden>
+            No matching parts found. Send us a request and we will check availability.
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="brands">
+        <div class="shell brand-section">
+          <div class="section__head">
+            <p class="kicker">Vehicle support</p>
+            <h2>Focused support for selected brands.</h2>
+            <p>MotorMart keeps the catalogue easy to understand: vehicle brand, condition, model range, warranty and availability are shown before the enquiry.</p>
+          </div>
+          <div class="brand-grid">
+            <article><strong>BMW</strong><span>Reconditioned, used imported and CKD parts</span></article>
+            <article><strong>Mercedes-Benz</strong><span>Engines, nose cuts and premium components</span></article>
+            <article><strong>Range Rover</strong><span>Body, lighting and drivetrain parts</span></article>
+            <article><strong>BYD</strong><span>Brand-new Radex parts</span></article>
+            <article><strong>DFSK</strong><span>Brand-new Radex service parts</span></article>
+            <article><strong>Haval</strong><span>Brand-new Radex SUV parts</span></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--support" id="support">
+        <div class="shell">
+          <div class="section__head">
+            <p class="kicker">Why choose us</p>
+            <h2>Built for confident parts enquiries.</h2>
+          </div>
+          <div class="feature-grid">
+            <article>
+              <h3>Product quality</h3>
+              <p>Clear listing details, availability notes and warranty expectations before the conversation starts.</p>
+            </article>
+            <article>
+              <h3>Availability focus</h3>
+              <p>Browse available examples or request a specific part for quick source checking.</p>
+            </article>
+            <article>
+              <h3>Practical support</h3>
+              <p>Helpful for workshops, dealers and car owners who need straightforward fitment communication.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section request-section" id="request">
+        <div class="shell request-layout">
+          <div>
+            <p class="kicker">Request a Part</p>
+            <h2>Need something specific?</h2>
+            <p>
+              Send the vehicle brand, model, year and part details. MotorMart can check availability and reply by phone or WhatsApp.
+            </p>
+            <div class="tag-row tag-row--loose">
+              <span>Brand</span><span>Model</span><span>Year</span><span>Part number</span><span>WhatsApp</span>
+            </div>
+          </div>
+          <form class="form-card" id="requestForm">
+            <div class="form-grid">
+              <label><span>Full name</span><input required name="name" autocomplete="name" /></label>
+              <label><span>Phone or WhatsApp</span><input required name="phone" autocomplete="tel" /></label>
+            </div>
+            <div class="form-grid">
+              <label><span>Vehicle brand</span><input required name="brand" /></label>
+              <label><span>Model / year</span><input name="model" /></label>
+            </div>
+            <label><span>Part details</span><textarea name="message" placeholder="Tell us which part you need, including part number if available"></textarea></label>
+            <button class="button" type="submit">Send Part Request</button>
+          </form>
+        </div>
+      </section>
+
+      <section class="section" id="contact">
+        <div class="shell">
+          <div class="section__head">
+            <p class="kicker">Contact</p>
+            <h2>Ready for enquiries.</h2>
+            <p>Use the basket or request form to prepare a quick parts enquiry.</p>
+          </div>
+          <div class="contact-grid">
+            <article class="contact-card">
+              <h3>Product enquiry</h3>
+              <p>Open a product card, add it to the basket or ask a direct product question.</p>
+              <button class="button" type="button" data-open-enquiry="General parts enquiry">Open Enquiry Form</button>
+            </article>
+            <article class="contact-card">
+              <h3>WhatsApp follow-up</h3>
+              <p>The form collects the details needed for a normal WhatsApp conversation.</p>
+              <a class="button button--ghost" href="https://wa.me/?text=Hello%20MotorMart%2C%20I%20would%20like%20to%20enquire%20about%20automotive%20parts." target="_blank" rel="noopener">Start WhatsApp Enquiry</a>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer__inner shell">
+        <a class="footer__brand" href="#home" aria-label="MotorMart home">
+          <img src="/assets/motormart-logo-official.png" alt="MotorMart logo" width="36" height="36" />
+          <strong>MotorMart</strong>
+        </a>
+        <span>Automotive parts for selected premium, electric and SUV brands.</span>
+        <span>Ranges | Catalogue | Brands | Request a Part | Contact</span>
+      </div>
+    </footer>
+
+    <button class="basket-button" type="button" id="basketButton" aria-haspopup="dialog">
+      Enquiry Basket <span id="basketCount">0</span> | <span id="basketTotal">BDT 0</span>
+    </button>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <div class="modal" id="enquiryModal" hidden>
+      <div class="modal__panel" role="dialog" aria-modal="true" aria-labelledby="enquiryTitle">
+        <div class="modal__head">
+          <h2 id="enquiryTitle">Product Enquiry</h2>
+          <button class="icon-button" type="button" data-close-modal aria-label="Close enquiry">x</button>
+        </div>
+        <p class="modal__product" id="modalProduct"></p>
+        <form class="modal-form" id="enquiryForm">
+          <label><span>Your name</span><input required name="name" autocomplete="name" /></label>
+          <label><span>Phone or WhatsApp</span><input required name="phone" autocomplete="tel" /></label>
+          <label><span>Message</span><textarea name="message" placeholder="Add model, year, delivery location or compatibility questions"></textarea></label>
+          <button class="button" type="submit">Send Enquiry</button>
+        </form>
+      </div>
+    </div>
+
+    <div class="modal" id="basketModal" hidden>
+      <div class="modal__panel" role="dialog" aria-modal="true" aria-labelledby="basketTitle">
+        <div class="modal__head">
+          <h2 id="basketTitle">Enquiry Basket</h2>
+          <button class="icon-button" type="button" data-close-basket aria-label="Close basket">x</button>
+        </div>
+        <div class="basket-list" id="basketList"></div>
+        <div class="basket-summary">
+          <strong>Total</strong>
+          <span id="basketModalTotal">BDT 0</span>
+        </div>
+        <button class="button" type="button" id="basketEnquiryButton">Enquire About Basket</button>
+      </div>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
