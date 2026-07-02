@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 540" role="img" aria-label="Product image unavailable">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#2b2a25"/><stop offset="1" stop-color="#c9924c"/></linearGradient></defs>
+  <rect width="720" height="540" fill="url(#bg)"/>
+  <rect x="58" y="58" width="604" height="424" rx="18" fill="rgba(0,0,0,.28)" stroke="rgba(255,255,255,.22)"/>
+  <path d="M185 318c40-76 92-114 156-114s116 38 156 114" fill="none" stroke="#f5f1e9" stroke-width="18" stroke-linecap="round" opacity=".82"/>
+  <path d="M214 322h292" stroke="#f5f1e9" stroke-width="12" stroke-linecap="round" opacity=".9"/>
+  <text x="360" y="392" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" font-weight="800" fill="#f5f1e9">MOTORMART</text>
+</svg>
